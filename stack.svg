@@ -134,7 +134,6 @@
 
     </linearGradient>
   </defs>
-
   <rect
     class="bg-rect"
     width="100%"
@@ -142,7 +141,6 @@
     rx="14"
     fill="url(#bg)"
   />
-
   <g class="corner">
     <rect
       x="40"
@@ -150,7 +148,6 @@
       width="22"
       height="2"
       fill="#5b00b7"/>
-
     <rect
       x="40"
       y="42"
@@ -158,8 +155,6 @@
       height="22"
       fill="#5b00b7"/>
   </g>
-
-
   <g transform="translate(800 0) scale(-1 1)">
     <g class="corner">
 
@@ -180,7 +175,6 @@
     </g>
   </g>
   <!-- title -->
-
   <text
     class="heading"
     x="48"
@@ -189,13 +183,9 @@
     font-family="Courier New"
     font-size="36"
     font-weight="700">
-
   ./Stack
-
   </text>
-
   <!-- underline -->
-
   <rect
     class="underline"
     x="48"
@@ -205,9 +195,7 @@
     rx="1"
     fill="#5b00b7"
   />
-
   <!-- meta -->
-
   <text
     class="meta"
     x="48"
@@ -216,23 +204,13 @@
     font-family="monospace"
     font-size="15"
     letter-spacing="2">
-
   Things I use to create.
-
   </text>
-
-
-
     <!-- chips -->
-
   <g class="item-glow" id="stack-items">
-
-
-    
     <g 
       class="chip"
       style="--i:0">
-
       <rect
         x="56"
         y="170"
@@ -243,8 +221,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="120"
         y="184"
@@ -256,13 +232,10 @@
         dominant-baseline="middle">
         TYPESCRIPT
       </text>
-
     </g>
-
     <g 
       class="chip"
       style="--i:1">
-
       <rect
         x="194"
         y="170"
@@ -273,8 +246,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="235.5"
         y="184"
@@ -286,9 +257,7 @@
         dominant-baseline="middle">
         REACT
       </text>
-
     </g>
-
     <g 
       class="chip"
       style="--i:2">
@@ -303,8 +272,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="337.5"
         y="184"
@@ -316,9 +283,7 @@
         dominant-baseline="middle">
         NEXT.JS
       </text>
-
     </g>
-
     <g 
       class="chip"
       style="--i:3">
@@ -333,8 +298,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="453"
         y="184"
@@ -346,13 +309,10 @@
         dominant-baseline="middle">
         TAILWIND
       </text>
-
     </g>
-
     <g 
       class="chip"
       style="--i:4">
-
       <rect
         x="518"
         y="170"
@@ -363,8 +323,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="568.5"
         y="184"
@@ -376,13 +334,11 @@
         dominant-baseline="middle">
         NODE.JS
       </text>
-
     </g>
 
     <g 
       class="chip"
       style="--i:5">
-
       <rect
         x="629"
         y="170"
@@ -393,8 +349,6 @@
         stroke="#5b00b7"
         stroke-opacity="0.55"
       />
-
-
       <text
         x="675"
         y="184"
@@ -406,98 +360,21 @@
         dominant-baseline="middle">
         PYTHON
       </text>
-
     </g>
 
-    <g 
-      class="chip"
-      style="--i:6">
+<g class="chip" style="--i:6">
+  <rect x="56" y="212" width="110" height="28" rx="14" fill="#101114" stroke="#5b00b7" stroke-opacity="0.55" />
+  <text x="111" y="226" fill="#fff" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1" text-anchor="middle" dominant-baseline="middle">
+    SUPABASE
+  </text>
+</g>
 
-      <rect
-        x="56"
-        y="212"
-        width="92"
-        height="28"
-        rx="14"
-        fill="#101114"
-        stroke="#5b00b7"
-        stroke-opacity="0.55"
-      />
-
-
-      <text
-        x="102"
-        y="226"
-        fill="#fff"
-        font-family="ui-monospace, monospace"
-        font-size="12"
-        letter-spacing="1"
-        text-anchor="middle"
-        dominant-baseline="middle">
-        DOCKER
-      </text>
-
-    </g>
-
-    <g 
-      class="chip"
-      style="--i:7">
-
-      <rect
-        x="158"
-        y="212"
-        width="110"
-        height="28"
-        rx="14"
-        fill="#101114"
-        stroke="#5b00b7"
-        stroke-opacity="0.55"
-      />
-
-
-      <text
-        x="213"
-        y="226"
-        fill="#fff"
-        font-family="ui-monospace, monospace"
-        font-size="12"
-        letter-spacing="1"
-        text-anchor="middle"
-        dominant-baseline="middle">
-        SUPABASE
-      </text>
-
-    </g>
-
-    <g 
-      class="chip"
-      style="--i:8">
-
-      <rect
-        x="278"
-        y="212"
-        width="65"
-        height="28"
-        rx="14"
-        fill="#101114"
-        stroke="#5b00b7"
-        stroke-opacity="0.55"
-      />
-
-
-      <text
-        x="310.5"
-        y="226"
-        fill="#fff"
-        font-family="ui-monospace, monospace"
-        font-size="12"
-        letter-spacing="1"
-        text-anchor="middle"
-        dominant-baseline="middle">
-        GIT
-      </text>
-
-    </g>
+<g class="chip" style="--i:7">
+  <rect x="176" y="212" width="65" height="28" rx="14" fill="#101114" stroke="#5b00b7" stroke-opacity="0.55" />
+  <text x="208.5" y="226" fill="#fff" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1" text-anchor="middle" dominant-baseline="middle">
+    GIT
+  </text>
+</g>
 
 
   </g>
